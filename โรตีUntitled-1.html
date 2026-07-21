@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กูโรตีชาชัก @ยะลา</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        body {
+            background-color: #fcf8f2;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Navigation */
+        header {
+            background-color: #3e2723;
+            color: #fff;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #ffb300;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffb300;
+        }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            color: #ffb300;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        /* Section Container */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #3e2723;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #ffb300;
+            margin: 0.5rem auto 0;
+        }
+
+        /* About Section */
+        .about-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+            border-left: 5px solid #ffb300;
+        }
+
+        /* Menu Section */
+        .menu-category {
+            margin-bottom: 2.5rem;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            color: #5d4037;
+            margin-bottom: 1rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .menu-item {
+            background: #fff;
+            border-radius: 10px;
+            padding: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.2s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .menu-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #3e2723;
+        }
+
+        .menu-desc {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .menu-price {
+            font-weight: 600;
+            color: #d84315;
+            font-size: 1.1rem;
+            white-space: nowrap;
+        }
+
+        /* Location & Footer Section */
+        .location-info {
+            background: #3e2723;
+            color: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .location-info h3 {
+            color: #ffb300;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #211512;
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsive Navbar */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            nav a {
+                margin: 0 0.5rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="logo">กูโรตีชาชัก @ยะลา</div>
+        <nav>
+            <a href="#about">ที่มาของร้าน</a>
+            <a href="#menu">เมนูอาหาร</a>
+            <a href="#location">พิกัดร้าน</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section class="hero">
+        <h1>กูโรตีชาชัก @ยะลา</h1>
+        <p>ความอร่อยระดับตำนาน ชาชักเข้มข้น โรตีแป้งนุ่มกรอบ ชุมชนธนวิธี</p>
+    </section>
+
+    <div class="container">
+        
+        <!-- About Section (ที่มาร้าน) -->
+        <section id="about">
+            <h2 class="section-title">ที่มาของร้าน</h2>
+            <div class="about-card">
+                <p>
+                    <strong>กูโรตีชาชัก</strong> เริ่มต้นขึ้นจากความตั้งใจที่ต้องการเสิร์ฟเครื่องดื่มชาชักรสชาติเข้มข้น หอมกลิ่นชาตามแบบฉบับดั้งเดิม เสิร์ฟคู่กับโรตีหลากหลายหน้า ทั้งแป้งหนานุ่มและกรอบนอกนุ่มใน 
+                </p>
+                <br>
+                <p>
+                    สาขา <strong>ชุมชนธนวิธี จังหวัดยะลา</strong> เป็นจุดนัดพบยอดฮิตของคนในพื้นที่ ไม่ว่าจะมานั่งชิลล์คุยงาน พักผ่อนกับครอบครัว หรือสังสรรค์กับกลุ่มเพื่อนในบรรยากาศเป็นกันเอง พร้อมเสิร์ฟความอร่อยและใส่ใจในทุกๆ จาน
+                </p>
+            </div>
+        </section>
+
+        <!-- Menu Section (เมนูและราคา) -->
+        <section id="menu">
+            <h2 class="section-title">เมนูแนะนำ</h2>
+
+            <!-- หมวดหมู่: โรตี -->
+            <div class="menu-category">
+                <h3 class="category-title">🥞 เมนูโรตี (Roti)</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">โรตีทิชชู่ นม-น้ำตาล</div>
+                            <div class="menu-desc">แป้งบางกรอบอร่อย ยอดฮิต</div>
+                        </div>
+                        <div class="menu-price">45 ฿</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">โรตีใสไข่</div>
+                            <div class="menu-desc">แป้งนุ่ม ใส่ไข่แบบจัดเต็ม</div>
+                        </div>
+                        <div class="menu-price">35 ฿</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">โรตีฝอยทอง</div>
+                            <div class="menu-desc">ราดนมสด ท็อปด้วยฝอยทองหวานกำลังดี</div>
+                        </div>
+                        <div class="menu-price">55 ฿</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">โรตีชีส</div>
+                            <div class="menu-desc">ชีสยืดๆ หอมมันกลมกล่อม</div>
+                        </div>
+                        <div class="menu-price">60 ฿</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- หมวดหมู่: เครื่องดื่ม -->
+            <div class="menu-category">
+                <h3 class="category-title">🥤 เมนูเครื่องดื่ม (Drinks)</h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">ชาชัก (เย็น)</div>
+                            <div class="menu-desc">ชาใต้เข้มข้น ฟองนุ่ม ละมุนลิ้น</div>
+                        </div>
+                        <div class="menu-price">40 ฿</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">ชาชัก (ร้อน)</div>
+                            <div class="menu-desc">หอมกลิ่นชา ชุ่มคอ</div>
+                        </div>
+                        <div class="menu-price">30 ฿</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">ชาเขียวเย็น</div>
+                            <div class="menu-desc">ชาเขียวหอมหวานกำลังดี</div>
+                        </div>
+                        <div class="menu-price">40 ฿</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-name">โกโก้เย็น</div>
+                            <div class="menu-desc">เข้มข้น สะใจคนชอบช็อกโกแลต</div>
+                        </div>
+                        <div class="menu-price">45 ฿</div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Location Section (ที่อยู่ร้าน) -->
+        <section id="location">
+            <h2 class="section-title">พิกัดร้าน</h2>
+            <div class="location-info">
+                <h3>📍 ร้านกูโรตีชาชัก สาขายะลา</h3>
+                <p>ตั้งอยู่ใน <strong>ชุมชนธนวิธี อำเภอเมืองยะลา จังหวัดยะลา</strong></p>
+                <p style="margin-top: 0.5rem; opacity: 0.9;">⏰ เปิดให้บริการทุกวัน: 12:00 - 22:00 น.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 กูโรตีชาชัก @ยะลา (ชุมชนธนวิธี) - สงวนลิขสิทธิ์</p>
+    </footer>
+
+</body>
+</html>
